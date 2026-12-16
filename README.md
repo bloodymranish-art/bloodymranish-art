@@ -1,7 +1,7 @@
 ### 💫 About Me:
-Hi there, I'm **Anish Yadav** 👋 — a 3rd-year B.Tech CSE student at IIIT Bhopal (Class of 2027).
+Hi there, I'm **Anish Yadav** 👋 — a 4th-year B.Tech CSE student at IIIT Bhopal (Class of 2027).
 
-- 🔭 I'm currently working on **Machine Learning**, **Deep Learning**, and **Backend Engineering**
+- 🔭 I'm currently working on **Machine Learning**, **Agentic Ai**, and **Backend Engineering**
 - 🏗️ I enjoy designing **scalable backend systems** and **distributed architectures**
 - 🌱 I'm currently learning **Data Structures & Algorithms**, **Computer Vision**, and **System Design**
 - 👯 I'm looking to collaborate on **Machine Learning** and **Backend/System Design** projects
